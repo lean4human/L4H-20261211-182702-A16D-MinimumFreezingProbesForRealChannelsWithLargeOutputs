@@ -26,13 +26,13 @@
       },
       "source": {
         "authors": [
-          "lexa-ms"
+          "Trureturing team"
         ],
-        "locator": "Trureturing Library note, opening paragraph under Finite calibration by maximally imaginary pure states and the subsection Sharp calibration with the two orthogonal output flags. Formalization request 1986, the large-output calibration proof.",
+        "locator": "Trureturing Library note, subsection Sharp calibration with the two orthogonal output flags, from the spanning argument through the last paragraph on the two output flags. Formalization request 1986, large-output proof, from the spanning argument through the concluding paragraph on the exact cutoff.",
         "path": "README.md",
-        "prior_credit": "The Trureturing Library entry introduced by lexa-ms asks for the least universal probe count and gives the sharp upper and lower bounds in the same record. Tong, Zheng, Wu and Wu supply the unified conjugate divergence and the freezing context in their paper.",
-        "revision": "3198c8411800d8685c998d53802258acff96b223",
-        "sha256": "04d94845eee024951dcbe6ad7c51ac2e0ba3788ac705feddf56e32d09257cbee"
+        "prior_credit": "The general calibration question is stated in the opening Library paragraph. The large-output theorem and both sharp bounds are credited to the Trureturing team as documented in the Library and formalization request 1986. GitHub lists AlyciaBHZ as the issue opener and associates that account with the Library commit. The Git author display name on that commit is lexa-ms. The originator of the general question is undocumented in the available records. Tong, Zheng, Wu and Wu supply the divergence and freezing framework.",
+        "revision": "0b30048be9f3e82d5b8b45ab0feb48644048ece8",
+        "sha256": "bf4d7e73c2728d0ebf42ec2e168b729a2be820fe1ca0a743ed7e2eb111be6a42"
       },
       "state": "preparing",
       "target_digest": "9d7b4fd1f26394d6e7a572a3e71f25c76ecce748d686a61a13483aed2b2def10"
