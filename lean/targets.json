@@ -24,6 +24,30 @@
           "value": "当输出维数至少为两倍输入维数减二时，精确确定认证所有最大虚性纯态均被冻结所需的预选探针数。"
         }
       },
+      "review": {
+        "boundary_cases": "The dimension cutoff includes equality, the two-dimensional input case gives one probe, and beta equal to one is allowed. The output support test includes singular and mixed states.",
+        "correspondence": {
+          "conclusion": "The target requires a universal certifying family at the exact ceiling of half the real traceless symmetric dimension, and excludes all smaller certifying families.",
+          "correspondence": "Every eligible finite real Kraus family represents a channel, and orthogonality of its output span to the conjugate span is equivalent to maximum output imaginarity for the given parameters.",
+          "definitions": "The frozen target uses normalized complex vectors, finite real Kraus families and bilinear pairings of Kraus images. These encode pure maxima, real channels and orthogonal conjugate output supports.",
+          "hypotheses": "The input dimension is at least two and the output dimension is at least twice the input dimension minus two. The parameter ranges are expressed in the manuscript and absorbed by the support characterization in Lean.",
+          "reviewer": "site-review-V39zKTG-xjPU7LoYxi7OJFaOsa8j6fTMx9x4AOIwE7g",
+          "scope": "This manuscript covers the Trureturing team's written large-output theorem. The square qutrit theorem is documented separately in Library lines 39 to 47 and issue body lines 120 to 165. At input dimension three the large-output cutoff is four. The paper supplies the divergence and real-channel framework.",
+          "source_statement": "The Library opening paragraph states the general least-probe question. Its sharp calibration subsection and the separate large-output proof in formalization request 1986 give the exact count for the frozen branch. The issue also requests formalization of that count. Its heading and proof conclusion cover output dimension at least twice the input dimension minus two. Its opening theorem sentence uses the stronger cutoff of twice the input dimension."
+        },
+        "dependencies": "Equation Two supplies the divergence formula. The Library note and formalization request 1986 supply the support reduction and the two sharp bounds. The target imports Mathlib and expresses the equivalent predicates directly.",
+        "domains": "The dimensions and family lengths are natural numbers, the normalized input vectors are complex, and the Kraus entries are real in fixed coordinate bases.",
+        "evidence": {
+          "audit_sha256": "0656fd0491df4789b5a4a8a837a336ab08f8391d26670cda6425d81e8254a6fb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "36c37346d3160a4c6d73a309f86659417d10d20850abe3c063deed3ad738d0ce"
+        },
+        "nonvacuity": "Every admitted input dimension has circular pure maximizers. Every admitted dimension pair has a real isometric embedding channel. The least-element condition requires an attaining family.",
+        "preparer": "site-publication-0b30048be9f3e82d5b8b45ab0feb48644048ece8",
+        "reviewer": "site-review-V39zKTG-xjPU7LoYxi7OJFaOsa8j6fTMx9x4AOIwE7g",
+        "source_sha256": "bf4d7e73c2728d0ebf42ec2e168b729a2be820fe1ca0a743ed7e2eb111be6a42",
+        "target_digest": "9d7b4fd1f26394d6e7a572a3e71f25c76ecce748d686a61a13483aed2b2def10"
+      },
       "source": {
         "authors": [
           "Trureturing team"
@@ -34,7 +58,7 @@
         "revision": "0b30048be9f3e82d5b8b45ab0feb48644048ece8",
         "sha256": "bf4d7e73c2728d0ebf42ec2e168b729a2be820fe1ca0a743ed7e2eb111be6a42"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9d7b4fd1f26394d6e7a572a3e71f25c76ecce748d686a61a13483aed2b2def10"
     }
   }
