@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-182702-A16D-MinimumFreezingProbesForRealChannelsWithLargeOutputs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $d$ and $e$ be the input and output dimensions, with $d\\ge 2$ and $e\\ge 2d-2$. Fix $0<\\alpha<1$ and $0<\\beta\\le 1$. A probe is a pure input that attains the maximum of the unified conjugate divergence $M^H_{\\alpha,\\beta}$. Say a real channel freezes a probe if its output still attains that maximum.\n\nA family of probes certifies freezing if every real channel from dimension $d$ to dimension $e$ that freezes all members of the family also freezes every pure maximizer. The least possible size of a certifying family is\n$$\n\\left\\lceil \\frac{1}{2}\\left(\\frac{d(d+1)}{2}-1\\right)\\right\\rceil .\n$$\nThus a family of that size can be chosen independently of the channel, and for every smaller family there is a real channel that freezes all its members and fails to freeze some pure maximizer.",
+          "title": "Minimum freezing probes for real channels with large outputs",
+          "value": "Determines exactly how many channel-independent pure probes certify freezing of every pure maximizer once the output dimension is at least twice the input dimension minus two."
+        },
+        "zh": {
+          "statement": "设输入、输出维数分别为 $d$ 和 $e$，满足 $d\\ge 2$ 和 $e\\ge 2d-2$。固定 $0<\\alpha<1$ 和 $0<\\beta\\le 1$。探针是使统一共轭散度 $M^H_{\\alpha,\\beta}$ 取到最大值的纯输入态。若实信道的输出仍取到该最大值，就称该信道冻结此探针。\n\n若从维数 $d$ 到维数 $e$ 的每个实信道，只要冻结一个探针族中的所有成员，就必然冻结每个达到最大值的纯态，则称该探针族能够认证冻结。能够认证冻结的探针族最少需要\n$$\n\\left\\lceil \\frac{1}{2}\\left(\\frac{d(d+1)}{2}-1\\right)\\right\\rceil\n$$\n个探针。达到此数目的探针族可以预先选定。对任意更小的探针族，都存在一个实信道冻结其中所有探针，却使某个达到最大值的纯态失去最大值。",
+          "title": "大输出维数实量子信道的最少冻结校准探针数",
+          "value": "当输出维数至少为两倍输入维数减二时，精确确定认证所有最大虚性纯态均被冻结所需的预选探针数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "lexa-ms"
+        ],
+        "locator": "Trureturing Library note, opening paragraph under Finite calibration by maximally imaginary pure states and the subsection Sharp calibration with the two orthogonal output flags. Formalization request 1986, the large-output calibration proof.",
+        "path": "README.md",
+        "prior_credit": "The Trureturing Library entry introduced by lexa-ms asks for the least universal probe count and gives the sharp upper and lower bounds in the same record. Tong, Zheng, Wu and Wu supply the unified conjugate divergence and the freezing context in their paper.",
+        "revision": "3198c8411800d8685c998d53802258acff96b223",
+        "sha256": "04d94845eee024951dcbe6ad7c51ac2e0ba3788ac705feddf56e32d09257cbee"
+      },
+      "state": "preparing",
+      "target_digest": "9d7b4fd1f26394d6e7a572a3e71f25c76ecce748d686a61a13483aed2b2def10"
+    }
+  }
 }
