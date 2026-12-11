@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Equality in the output bound is admitted. When the input dimension is two the output bound is two.",
+      "clause": "dimension-range",
+      "conclusion": "At every admitted pair of dimensions the statement asks for the sharp certifying cardinality of a real channel calibration family.",
+      "definitions": "The input coordinates belong to the finite type of size d and the output coordinates belong to the finite type of size e.",
+      "dependencies": "The large output lower bound uses two orthogonal output ranges whose ranks are each at most the input dimension minus one.",
+      "hypotheses": "The source supplies an input dimension of at least two and an output dimension of at least twice the input dimension minus two.",
+      "nonvacuity": "The dimension hypotheses allow both a circular pure input and a real coordinate embedding channel at every admitted pair.",
+      "quantifiers": "The proposition ranges over every pair of natural input and output dimensions satisfying the displayed inequalities.",
+      "scope_and_credit": "Library lines 36 to 37, the issue heading at line 80, and the conclusion at lines 117 to 118 give this range. The issue opening at lines 82 to 84 uses a stronger threshold. The two output flags in lines 109 to 118 establish the wider range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Beta equal to one is included. Alpha endpoints and beta equal to zero lie outside the domain in the frozen statement.",
+      "clause": "pure-maximizers-and-parameters",
+      "conclusion": "A unit pure input attains the maximum exactly when its one dimensional support is orthogonal to its entrywise conjugate.",
+      "definitions": "Lean uses a subtype requiring a sum of modulus squares equal to one and a bilinear self-pairing equal to zero.",
+      "dependencies": "Equation Two and the positivity of both spectral powers identify maximum divergence with zero trace affinity and orthogonal supports.",
+      "hypotheses": "Alpha lies strictly between zero and one. Beta is strictly positive and at most one. These hypotheses make the maximizing predicate parameter independent.",
+      "nonvacuity": "Two orthonormal real coordinate vectors give a normalized complex combination with zero bilinear self-pairing in every admitted input dimension.",
+      "quantifiers": "The probe predicate applies to every normalized complex input vector and works for every choice of the two admissible parameters.",
+      "scope_and_credit": "Tong, Zheng, Wu and Wu give the divergence in Equation Two. The Library note states the associated pure maximizer characterization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A Kraus list may include zero or redundant entries. An empty list cannot satisfy the diagonal identity in an admitted dimension.",
+      "clause": "real-trace-preserving-channel",
+      "conclusion": "A family satisfying the displayed identity determines a completely positive trace-preserving map, and each real channel admits such a family.",
+      "definitions": "The real matrix type fixes the coefficient field and the rectangular shape. The double sum is the input Gram identity entrywise.",
+      "dependencies": "The primary paper gives Kraus complete positivity and normalization. Reality identifies each adjoint of a Kraus matrix with its transpose.",
+      "hypotheses": "The coordinate bases fix conjugation. The sum of the real transpose products must equal the input identity.",
+      "nonvacuity": "Since the output dimension is at least the input dimension, a real coordinate embedding defines a one Kraus trace-preserving channel.",
+      "quantifiers": "Each channel is represented by a finite real Kraus family and the matrix identity is checked for every pair of input coordinates.",
+      "scope_and_credit": "Section Two provides the real channel convention. The Library note uses it for rectangular input and output dimensions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The span description applies to mixed or singular outputs and absorbs zero Kraus images without changing the criterion.",
+      "clause": "output-freezing",
+      "conclusion": "Every bilinear pairing vanishes exactly when the span of the Kraus images is orthogonal to its conjugate, which is maximum output divergence.",
+      "definitions": "The matrix-vector product casts real entries to complex numbers. The output check sums the componentwise product of two Kraus images.",
+      "dependencies": "A finite sum of positive rank one image operators has support equal to the span of its image vectors. The maximum criterion uses both output supports.",
+      "hypotheses": "The input is a normalized pure maximizer. The same real Kraus representation determines the conjugate output support by entrywise conjugation.",
+      "nonvacuity": "A real coordinate embedding preserves each bilinear self-pairing and therefore freezes every pure maximizer.",
+      "quantifiers": "Both Kraus indices independently traverse the full family for each supplied pure maximizer, including every equal-index pair.",
+      "scope_and_credit": "The Library Kraus characterization and formalization request 1986 provide the pairwise support test used in the target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An indexed finite family may repeat a probe or a phase representative. Removing repetitions cannot raise the minimum certifying cardinality.",
+      "clause": "universal-certificate",
+      "conclusion": "Every channel freezing the chosen family must freeze every member of the pure maximizer subtype, including pure inputs outside the listed family.",
+      "definitions": "Certification says that trace preservation together with freezing of all listed probes implies universal freezing of pure maximizers.",
+      "dependencies": "The fixed channel and output maximum predicates are independent of a choice of minimal Kraus representation, by their support interpretation.",
+      "hypotheses": "Only real trace-preserving channels of the fixed dimensions enter the implication, and every listed probe belongs to the pure maximizer subtype.",
+      "nonvacuity": "Pure maximizers and qualifying real channels exist. A real isometric embedding supplies a channel satisfying the freezing premise for any family.",
+      "quantifiers": "The probe family is fixed before quantifying over the length and matrices of a channel Kraus list. The implication then ranges over every pure maximizer.",
+      "scope_and_credit": "Library line 16 records the general minimum-probe question, and the large-output team theorem treats it for the specified dimension range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For input dimension two the least number is one, and the lower bound excludes the empty family. The output dimension may equal the lower cutoff.",
+      "clause": "sharp-cardinality",
+      "conclusion": "The membership component of IsLeast gives an attaining family. Its lower bound precludes a certifying family at each smaller cardinality.",
+      "definitions": "The natural number D is the dimension of the real traceless symmetric matrix space. Adding one before dividing by two computes its half ceiling.",
+      "dependencies": "The written upper bound uses the two directions from each real orthonormal pair. The lower bound uses two effects supported on orthogonal output ranges.",
+      "hypotheses": "The statement fixes both dimension inequalities. Its family length is a natural number indexing pure maximizers by a finite type.",
+      "nonvacuity": "The source upper bound exhibits enough probe directions to span the test space. Its lower bound supplies genuine trace-preserving counterexample channels.",
+      "quantifiers": "For each admitted pair of dimensions there is a family of the stated size. Every smaller family has a channel counterexample under classical logic.",
+      "scope_and_credit": "The Trureturing team gives attainment and the matching counterexample in Library lines 28 to 37 and issue body lines 86 to 118. The concluding sentence of the latter proof gives the exact output cutoff.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "36c37346d3160a4c6d73a309f86659417d10d20850abe3c063deed3ad738d0ce",
+  "repository": "lean4human/L4H-20261211-182702-A16D-MinimumFreezingProbesForRealChannelsWithLargeOutputs",
+  "reviewer_operation": "site-review-V39zKTG-xjPU7LoYxi7OJFaOsa8j6fTMx9x4AOIwE7g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Library opening paragraph poses the general calibration question. Its large-output subsection states and proves the exact count for the frozen dimensions. Formalization request 1986 names that count in its formalization scope and gives the separate proof in body lines 80 through 118. The two effects each have rank at most the input dimension minus one, so both output ranges fit at the cutoff in the proof conclusion, including equality. The opening theorem sentence uses a stronger sufficient dimension bound. The spanning upper bound depends only on the input dimension. The frozen target requires attainment and a counterexample channel for each smaller family. The distinct square qutrit case has its own proof. Tong, Zheng, Wu and Wu supply the divergence and real channel definitions. The team records support attribution of the written theorem to the Trureturing team. The earliest individual proposer of the broader question remains undetermined.",
+  "source_digest": "bf4d7e73c2728d0ebf42ec2e168b729a2be820fe1ca0a743ed7e2eb111be6a42",
+  "target_id": "proposition"
+}
